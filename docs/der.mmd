@@ -1,0 +1,54 @@
+erDiagram
+    municipio ||--o{ setor_censitario : "cd_mun"
+    municipio ||--o{ escola : "cod_ibge"
+    setor_censitario ||--o{ escola : "cd_setor"
+    dependencia_administrativa ||--o{ escola : "dependencia"
+    curso_dagua }o--o{ setor_censitario : "ST_Intersects"
+    escola }o--o{ curso_dagua : "ST_DWithin 500 m"
+
+    municipio {
+        integer cod_ibge PK
+        varchar nome
+        char uf
+    }
+    dependencia_administrativa {
+        varchar codigo PK
+        varchar descricao
+    }
+    setor_censitario {
+        varchar cd_setor PK
+        varchar situacao
+        varchar cd_sit
+        varchar cd_tipo
+        numeric area_km2
+        integer cd_mun FK
+        varchar nm_dist
+        varchar nm_subdist
+        varchar cd_bairro
+        varchar nm_bairro
+        MultiPolygon geom
+    }
+    escola {
+        serial id_escola PK
+        varchar osm_id
+        varchar nome
+        varchar cod_inep
+        varchar logradouro
+        varchar bairro
+        integer cod_ibge FK
+        varchar cd_setor FK
+        varchar dependencia FK
+        date dt_coleta
+        Point geom
+    }
+    curso_dagua {
+        serial id_trecho PK
+        varchar osm_id
+        varchar nome
+        varchar tipo
+        boolean intermitente
+        numeric extensao_km
+        varchar fonte
+        date dt_coleta
+        MultiLineString geom
+    }

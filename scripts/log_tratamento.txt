@@ -1,0 +1,7 @@
+Colunas do arquivo: ['CD_SETOR', 'SITUACAO', 'CD_SIT', 'CD_TIPO', 'AREA_KM2', 'CD_REGIAO', 'NM_REGIAO', 'CD_UF', 'NM_UF', 'CD_MUN', 'NM_MUN', 'CD_DIST', 'NM_DIST', 'CD_SUBDIST', 'NM_SUBDIST', 'CD_BAIRRO', 'NM_BAIRRO', 'CD_NU', 'NM_NU', 'CD_FCU', 'NM_FCU', 'CD_AGLOM', 'NM_AGLOM', 'CD_RGINT', 'NM_RGINT', 'CD_RGI', 'NM_RGI', 'CD_CONCURB', 'NM_CONCURB']
+CRS original: EPSG:4674
+Setores lidos para o município: 414
+Geometrias inválidas corrigidas: 0
+Registros descartados (nulos/vazios): 0
+Tipos geométricos finais: ['MultiPolygon']
+Salvo: dados/tratados/setor_censitario.gpkg com 414 setores

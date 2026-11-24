@@ -1,0 +1,117 @@
+      tabela      | tipo_geometria  | srid 
+------------------+-----------------+------
+ curso_dagua      | MULTILINESTRING | 4674
+ escola           | POINT           | 4674
+ setor_censitario | MULTIPOLYGON    | 4674
+(3 linhas)
+
+      tabela      | problemas 
+------------------+-----------
+ escola           |         0
+ curso_dagua      |         0
+ setor_censitario |         0
+(3 linhas)
+
+ escolas_fora_do_setor 
+-----------------------
+                     0
+(1 linha)
+
+ escolas_municipio_divergente 
+------------------------------
+                            0
+(1 linha)
+
+           nome            | setores | escolas 
+---------------------------+---------+---------
+ Bela Vista de Minas       |      17 |       0
+ Itabira                   |     216 |       7
+ João Monlevade            |     122 |      37
+ Rio Piracicaba            |      29 |       3
+ São Gonçalo do Rio Abaixo |      30 |       1
+(5 linhas)
+
+      tabela      | total | cd_sit | cd_tipo | area_km2 | nm_dist | nm_subdist | cd_bairro | nm_bairro 
+------------------+-------+--------+---------+----------+---------+------------+-----------+-----------
+ setor_censitario |   414 |    414 |     414 |      414 |     414 |          0 |         0 |         0
+(1 linha)
+
+ tabela | total | cod_inep | logradouro | bairro | sem_nome 
+--------+-------+----------+------------+--------+----------
+ escola |    48 |       31 |         34 |     30 |        6
+(1 linha)
+
+   tabela    | total | nome | intermitente | extensao_km 
+-------------+-------+------+--------------+-------------
+ curso_dagua |   366 |  137 |            8 |         366
+(1 linha)
+
+ situacao | count 
+----------+-------
+ Rural    |    65
+ Urbana   |   349
+(2 linhas)
+
+ cd_tipo | count 
+---------+-------
+ 0       |   395
+ 1       |     5
+ 4       |     4
+ 6       |     3
+ 7       |     1
+ 9       |     6
+(6 linhas)
+
+  dependencia  | count 
+---------------+-------
+ NAO_INFORMADA |    46
+ PUBLICA       |     2
+(2 linhas)
+
+  tipo   | count 
+---------+-------
+ CORREGO |   350
+ RIO     |    16
+(2 linhas)
+
+    cd_setor     | situacao | cd_sit | cd_tipo | area_km2 | cd_mun  |       nm_dist       | nm_subdist | cd_bairro | nm_bairro 
+-----------------+----------+--------+---------+----------+---------+---------------------+------------+-----------+-----------
+ 310600205000001 | Urbana   | 1      | 0       | 0.209974 | 3106002 | Bela Vista de Minas |            |           | 
+(1 linha)
+
+ id_escola |    osm_id     |                 nome                  | cod_inep |    logradouro     |   bairro    | cod_ibge |    cd_setor     |  dependencia  | dt_coleta  
+-----------+---------------+---------------------------------------+----------+-------------------+-------------+----------+-----------------+---------------+------------
+         1 | way/319764400 | Escola Estadual Dr. Geraldo Parreiras | 31103527 | Avenida Aeroporto | Vila Tanque |  3136207 | 313620705000136 | NAO_INFORMADA | 2026-11-17
+(1 linha)
+
+ id_trecho |    osm_id     |      nome      | tipo | intermitente | extensao_km | fonte | dt_coleta  
+-----------+---------------+----------------+------+--------------+-------------+-------+------------
+         1 | way/241763781 | Rio Piracicaba | RIO  |              |      87.341 | OSM   | 2026-11-17
+(1 linha)
+
+                         nome                         |   municipio    | dist_m 
+------------------------------------------------------+----------------+--------
+ Escola Municipal Nonato Azevedo Campos               | Itabira        |     30
+ Centro Educacional Pequeno Príncipe                  | João Monlevade |     34
+ (sem nome)                                           | Itabira        |     38
+ CEMEI Maria Vitoria Fernandes de Souza               | João Monlevade |     51
+ Centro Educacional Roberto Porto Unidade II          | João Monlevade |     73
+ (sem nome)                                           | Rio Piracicaba |     81
+ Escola Municipal Murilo Garcia Moreira               | Rio Piracicaba |    101
+ Escola Infantil Pinguinho de Gente                   | João Monlevade |    114
+ Centro de Educação Infantil Pluft                    | João Monlevade |    131
+ Escola Estadual Luiz Prisco de Braga                 | João Monlevade |    188
+ (sem nome)                                           | Rio Piracicaba |    189
+ Escola Estadual Alberto Pereira Lima                 | João Monlevade |    206
+ Escola Estadual Antônio Papini                       | João Monlevade |    279
+ Centro de Ensinos Tecnologicos Joseph Hein (Centec)  | João Monlevade |    315
+ Escola Estadual Manoel Loureiro                      | João Monlevade |    326
+ Escola Municipal Odilia de Oliveira Costa            | Itabira        |    330
+ Escola Municipal Governador Israel Pinheiro          | João Monlevade |    368
+ Escola Municipal Cônego José Higino de Freitas       | João Monlevade |    430
+ Associação Monlevadense de Ensino Cooperativo (AMEC) | João Monlevade |    433
+ Escola Municipal Efigênio Mota                       | João Monlevade |    438
+ Escola Municipal Promorar                            | João Monlevade |    486
+ CESEC Professora Elza Maria                          | João Monlevade |    495
+(22 linhas)
+

@@ -1,0 +1,1060 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-11-17T20:10:08Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "way/319764400",
+      "properties": {
+        "@id": "way/319764400",
+        "addr:city": "João Monlevade",
+        "addr:postcode": "35930-438",
+        "addr:street": "Avenida Aeroporto",
+        "addr:suburb": "Vila Tanque",
+        "amenity": "school",
+        "name": "Escola Estadual Dr. Geraldo Parreiras",
+        "phone": "+553138523066",
+        "ref:INEP": "31103527",
+        "wikidata": "Q123997332",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1387857,
+          -19.8245052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/319764452",
+      "properties": {
+        "@id": "way/319764452",
+        "addr:city": "João Monlevade",
+        "addr:housenumber": "1",
+        "addr:postcode": "35930-438",
+        "addr:street": "Avenida Aeroporto",
+        "addr:suburb": "Vila Tanque",
+        "amenity": "school",
+        "name": "Escola Estadual Eugenia Scharle",
+        "wikidata": "Q123997314",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1381528,
+          -19.825003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/319764580",
+      "properties": {
+        "@id": "way/319764580",
+        "addr:city": "João Monlevade",
+        "addr:postcode": "35930-438",
+        "addr:street": "Avenida Aeroporto",
+        "addr:suburb": "Vila Tanque",
+        "amenity": "school",
+        "name": "Jardim Pequeno Polegar",
+        "note": "Local sem número",
+        "ref:INEP": "31243205",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1386032,
+          -19.8253601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/359425026",
+      "properties": {
+        "@id": "way/359425026",
+        "addr:city": "João Monlevade",
+        "addr:housenumber": "830",
+        "addr:postcode": "35930-480",
+        "addr:street": "Avenida Wilson Alverenga",
+        "addr:suburb": "Carneirinhos",
+        "amenity": "school",
+        "name": "Centro Educacional João Monlevade",
+        "ref:INEP": "31105091",
+        "wikidata": "Q123989014",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1711328,
+          -19.8083573
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/359848017",
+      "properties": {
+        "@id": "way/359848017",
+        "addr:city": "João Monlevade",
+        "addr:housenumber": "561",
+        "addr:postcode": "35930-112",
+        "addr:street": "Rua Dom Bosco",
+        "addr:suburb": "Aclimação",
+        "amenity": "school",
+        "name": "Escola Municipal Cônego José Higino de Freitas",
+        "phone": "+553138521195",
+        "wikidata": "Q123987850",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1876246,
+          -19.813382
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/359848941",
+      "properties": {
+        "@id": "way/359848941",
+        "addr:city": "João Monlevade",
+        "addr:housenumber": "568",
+        "addr:postcode": "35.930-074",
+        "addr:street": "Rua Alberto Scharle",
+        "addr:suburb": "Republica",
+        "amenity": "school",
+        "name": "Escola Estadual Antônio Papini",
+        "phone": "+553138521290",
+        "ref:INEP": "31103365",
+        "website": "https://srenovaera.educacao.mg.gov.br/55-escolas/153-ee-antonio-papini",
+        "wikidata": "Q123985421",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1834746,
+          -19.8109601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/359848943",
+      "properties": {
+        "@id": "way/359848943",
+        "addr:city": "João Monlevade",
+        "addr:housenumber": "561",
+        "addr:postcode": "35930-080",
+        "addr:street": "Rua Realeza",
+        "addr:suburb": "Republica",
+        "amenity": "school",
+        "check_date": "2026-06-23",
+        "name": "Escola Municipal Efigênio Mota",
+        "operator:type": "public",
+        "ref:INEP": "31280895",
+        "wikidata": "Q123985602",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1869042,
+          -19.8124843
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/460913980",
+      "properties": {
+        "@id": "way/460913980",
+        "addr:city": "João Monlevade",
+        "addr:housenumber": "330",
+        "addr:postcode": "35930-295",
+        "addr:street": "Avenida Cândido Dias",
+        "addr:suburb": "Loanda",
+        "amenity": "school",
+        "name": "Escola Estadual João XXIII",
+        "phone": "+553138511569",
+        "ref:INEP": "31103462",
+        "wikidata": "Q124014186",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1630646,
+          -19.822761
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/495666005",
+      "properties": {
+        "@id": "way/495666005",
+        "amenity": "school",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.2281802,
+          -19.7129041
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/575121478",
+      "properties": {
+        "@id": "way/575121478",
+        "amenity": "school",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1752063,
+          -19.9330799
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/575123346",
+      "properties": {
+        "@id": "way/575123346",
+        "addr:city": "Rio Piracicaba",
+        "amenity": "school",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1685861,
+          -19.9278102
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/651054561",
+      "properties": {
+        "@id": "way/651054561",
+        "amenity": "school",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.3463337,
+          -19.8356701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/681295623",
+      "properties": {
+        "@id": "way/681295623",
+        "addr:city": "João Monlevade",
+        "addr:street": "Avenida Luzia Brandão Fraga de Souza",
+        "addr:suburb": "Loanda",
+        "amenity": "school",
+        "name": "Escola Municipal Governador Israel Pinheiro",
+        "phone": "+553138516043",
+        "ref:INEP": "31105104",
+        "wikidata": "Q124014018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.166216,
+          -19.8353284
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/769442243",
+      "properties": {
+        "@id": "way/769442243",
+        "amenity": "school",
+        "name": "E.E.Trajano Procopio Alvarega Silva Monteiro - PREMEM",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.2218797,
+          -19.634794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/770378738",
+      "properties": {
+        "@id": "way/770378738",
+        "amenity": "school",
+        "name": "Senai",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.2228839,
+          -19.6121255
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/770378739",
+      "properties": {
+        "@id": "way/770378739",
+        "amenity": "school",
+        "name": "Senai",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.2221786,
+          -19.6116595
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1233653739",
+      "properties": {
+        "@id": "way/1233653739",
+        "addr:city": "João Monlevade",
+        "addr:housenumber": "97",
+        "addr:postcode": "35930-057",
+        "addr:street": "Rua Raposos",
+        "addr:suburb": "Lourdes",
+        "amenity": "school",
+        "email": "escola.103489@educacao.mg.gov.br",
+        "name": "Escola Estadual Luiz Prisco de Braga",
+        "phone": "+553138511551",
+        "ref:INEP": "31103489",
+        "wikidata": "Q123987959",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1779626,
+          -19.8152666
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1233656680",
+      "properties": {
+        "@id": "way/1233656680",
+        "addr:city": "João Monlevade",
+        "addr:housenumber": "115",
+        "addr:postcode": "35930-032",
+        "addr:street": "Rua Paracatu",
+        "amenity": "school",
+        "name": "Colégio Kennedy",
+        "ref:INEP": "31105953",
+        "website": "https://www.colegioefaculdadekennedy.com.br/",
+        "wikidata": "Q123988099",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1746715,
+          -19.8111959
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1233660624",
+      "properties": {
+        "@id": "way/1233660624",
+        "addr:city": "João Monlevade",
+        "addr:housenumber": "4982",
+        "addr:postcode": "35930-003",
+        "addr:street": "Avenida Getúlio Vargas",
+        "addr:suburb": "Carneirinhos",
+        "amenity": "school",
+        "name": "Escola Estadual Dona Jenny Faria",
+        "phone": "+553138524017",
+        "ref:INEP": "31103420",
+        "wikidata": "Q123988282",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1754969,
+          -19.8077647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1233663401",
+      "properties": {
+        "@id": "way/1233663401",
+        "addr:city": "João Monlevade",
+        "addr:postcode": "35930-199",
+        "addr:street": "Rua São Domingos do Prata",
+        "addr:suburb": "José Elói",
+        "amenity": "school",
+        "name": "Escola Estadual Louis Ensch",
+        "phone": "+553138511620",
+        "ref:INEP": "31103471",
+        "website": "https://srenovaera.educacao.mg.gov.br/banco-de-noticias/55-escolas/158-ee-louis-ensch",
+        "wikidata": "Q123988777",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.171115,
+          -19.8076743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1233671317",
+      "properties": {
+        "@id": "way/1233671317",
+        "addr:city": "João Monlevade",
+        "addr:housenumber": "214",
+        "addr:postcode": "35930-259",
+        "addr:street": "Praça Minas Gerais",
+        "addr:suburb": "Satélite",
+        "amenity": "school",
+        "email": "escola.103535@educacao.mg.gov.br",
+        "name": "Escola Estadual Rumia Maluf",
+        "ref:INEP": "31103535",
+        "website": "https://srenovaera.educacao.mg.gov.br/55-escolas/161-ee-rumia-maluf",
+        "wikidata": "Q123989033",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1659679,
+          -19.8153934
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1233678655",
+      "properties": {
+        "@id": "way/1233678655",
+        "addr:city": "João Monlevade",
+        "addr:housenumber": "265",
+        "addr:postcode": "35931-092",
+        "addr:street": "Rua Andes",
+        "addr:suburb": "Serra",
+        "amenity": "school",
+        "name": "Escola Municipal Promorar",
+        "phone": "+553138592592",
+        "ref:INEP": "31227897",
+        "wikidata": "Q123989084",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1820821,
+          -19.8334347
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1233925073",
+      "properties": {
+        "@id": "way/1233925073",
+        "addr:city": "João Monlevade",
+        "addr:housenumber": "800",
+        "addr:street": "Rua Barra Mansa",
+        "addr:suburb": "Vale do Sol",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Escola Municipal Germin Loureiro",
+        "phone": "+553138522681",
+        "ref:INEP": "31343110",
+        "wikidata": "Q123989161",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1758997,
+          -19.8009568
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1233951286",
+      "properties": {
+        "@id": "way/1233951286",
+        "addr:city": "João Monlevade",
+        "amenity": "school",
+        "name": "Centro de Ensinos Tecnologicos Joseph Hein (Centec)",
+        "ref:INEP": "31105945",
+        "wikidata": "Q123997486",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1375989,
+          -19.8211824
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1233960372",
+      "properties": {
+        "@id": "way/1233960372",
+        "addr:city": "João Monlevade",
+        "addr:street": "Rua Luiz Gonzaga",
+        "addr:suburb": "Santo Hipólito",
+        "amenity": "school",
+        "name": "Escola Estadual Antônio Loureiro Sobrinho",
+        "phone": "+553131930514",
+        "ref:INEP": "31103381",
+        "wikidata": "Q123997567",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1919795,
+          -19.8438055
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1233967976",
+      "properties": {
+        "@id": "way/1233967976",
+        "addr:city": "João Monlevade",
+        "amenity": "school",
+        "ref:INEP": "31370193",
+        "wikidata": "Q123997602",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1874432,
+          -19.8515033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1233969087",
+      "properties": {
+        "@id": "way/1233969087",
+        "addr:city": "João Monlevade",
+        "addr:housenumber": "101",
+        "addr:postcode": "35932-055",
+        "addr:street": "Rua Mendes Pimentel",
+        "addr:suburb": "Primeiro de Maio",
+        "amenity": "school",
+        "name": "Escola Municipal Professora Cicinha Moura Simon",
+        "phone": "+553138527598",
+        "ref:INEP": "31373923",
+        "wikidata": "Q123997611",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1811417,
+          -19.8516687
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1234024322",
+      "properties": {
+        "@id": "way/1234024322",
+        "addr:city": "João Monlevade",
+        "addr:housenumber": "234",
+        "addr:postcode": "35930-468",
+        "addr:street": "Rua Palmas",
+        "addr:suburb": "Baú",
+        "amenity": "school",
+        "name": "Escola de Educação Especial Maria Senhorinha (APAE)",
+        "ref:INEP": "31252433",
+        "wikidata": "Q123999464",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1496138,
+          -19.8202944
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1234026261",
+      "properties": {
+        "@id": "way/1234026261",
+        "addr:city": "João Monlevade",
+        "amenity": "school",
+        "name": "Associação Monlevadense de Ensino Cooperativo (AMEC)",
+        "ref:INEP": "31105961",
+        "wikidata": "Q123999537",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1899825,
+          -19.8155008
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1234029597",
+      "properties": {
+        "@id": "way/1234029597",
+        "addr:city": "João Monlevade",
+        "addr:street": "Rua José de Anchieta",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Centro Educacional Roberto Porto Unidade II",
+        "ref:INEP": "31325546",
+        "website": "https://cerpjm.com.br/",
+        "wikidata": "Q123999617",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1841224,
+          -19.8144857
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1234032032",
+      "properties": {
+        "@id": "way/1234032032",
+        "addr:city": "João Monlevade",
+        "addr:street": "Rua Virgílio Lima",
+        "addr:suburb": "Carneirinhos",
+        "amenity": "school",
+        "name": "Centro Educacional Sítio do Pica Pau Amarelo",
+        "ref:INEP": "31340723",
+        "wikidata": "Q123999708",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1720438,
+          -19.8096999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1234038488",
+      "properties": {
+        "@id": "way/1234038488",
+        "addr:city": "João Monlevade",
+        "addr:street": "Avenida Cândido Dias",
+        "amenity": "school",
+        "name": "Cemei Luz aos Pequeninos Loanda",
+        "wikidata": "Q123999797",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1642044,
+          -19.8259958
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1234048765",
+      "properties": {
+        "@id": "way/1234048765",
+        "addr:city": "João Monlevade",
+        "addr:street": "Rua José Faustino Taveira",
+        "amenity": "school",
+        "name": "CEMEI Maria Vitoria Fernandes de Souza",
+        "ref:INEP": "31370207",
+        "wikidata": "Q123999831",
+        "wikimedia_commons": "File:CEMEI Maria Vitoria Fernandes de Souza (João Monlevade) 01.jpg",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.2003487,
+          -19.8183731
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1234201723",
+      "properties": {
+        "@id": "way/1234201723",
+        "addr:city": "João Monlevade",
+        "addr:housenumber": "192",
+        "addr:street": "Rua Padre Pinto",
+        "addr:suburb": "Lucilia",
+        "amenity": "school",
+        "name": "Centro De Educação Infantil Barquinho Amarelo",
+        "ref:INEP": "31374377",
+        "wikidata": "Q124004535",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1703762,
+          -19.81091
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1234207381",
+      "properties": {
+        "@id": "way/1234207381",
+        "addr:city": "João Monlevade",
+        "addr:housenumber": "51",
+        "addr:street": "Rua Alvinópolis",
+        "addr:suburb": "Lourdes",
+        "amenity": "school",
+        "name": "Centro de Educação Infantil Pluft",
+        "wikidata": "Q124004573",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1783739,
+          -19.8162748
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1234220311",
+      "properties": {
+        "@id": "way/1234220311",
+        "addr:city": "João Monlevade",
+        "addr:housenumber": "60",
+        "addr:postcode": "35.930-344",
+        "addr:street": "Rua Salinas",
+        "addr:suburb": "Loanda",
+        "amenity": "school",
+        "ref:INEP": "31301752",
+        "wikidata": "Q124004634",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1633835,
+          -19.8208502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1234290027",
+      "properties": {
+        "@id": "way/1234290027",
+        "addr:city": "João Monlevade",
+        "addr:housenumber": "395",
+        "addr:postcode": "35930-079",
+        "addr:street": "Avenida Castelo Branco",
+        "addr:suburb": "Republica",
+        "amenity": "school",
+        "name": "Centro Educacional Pequeno Príncipe",
+        "wikidata": "Q124011252",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.183456,
+          -19.815225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1234305354",
+      "properties": {
+        "@id": "way/1234305354",
+        "addr:city": "João Monlevade",
+        "addr:postcode": "35931-017",
+        "addr:street": "Rua Caetés",
+        "addr:suburb": "Loanda",
+        "amenity": "school",
+        "name": "Escola Estadual Alberto Pereira Lima",
+        "phone": "+553138515752",
+        "ref:INEP": "31103349",
+        "website": "https://www.mg.gov.br/instituicao_unidade/escola-estadual-alberto-pereira-lima",
+        "wikidata": "Q124013970",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1686991,
+          -19.8350654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1234312406",
+      "properties": {
+        "@id": "way/1234312406",
+        "addr:city": "João Monlevade",
+        "addr:street": "Rua Wilson de Souza",
+        "addr:suburb": "Laranjeiras",
+        "amenity": "school",
+        "name": "Escola Estadual Bairro Laranjeiras",
+        "phone": "+553131930507",
+        "ref:INEP": "31103411",
+        "wikidata": "Q124014082",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1579201,
+          -19.8286257
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1234334621",
+      "properties": {
+        "@id": "way/1234334621",
+        "addr:city": "João Monlevade",
+        "addr:postcode": "35.931-112",
+        "addr:street": "Rua Nova York",
+        "addr:suburb": "Cruzeiro Celeste",
+        "amenity": "school",
+        "name": "Escola Estadual Manoel Loureiro",
+        "phone": "+553138525044",
+        "ref:INEP": "31103497",
+        "wikidata": "Q124014328",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1788138,
+          -19.8421421
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1234354615",
+      "properties": {
+        "@id": "way/1234354615",
+        "addr:city": "João Monlevade",
+        "addr:housenumber": "1397",
+        "addr:postcode": "35931-130",
+        "addr:street": "Rua Nova York",
+        "addr:suburb": "Novo Cruzeiro",
+        "amenity": "school",
+        "name": "Escola Municipal Monteiro Lobato",
+        "phone": "+553138516211",
+        "ref:INEP": "31227889",
+        "wikidata": "Q124016557",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.185901,
+          -19.8471445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1364108940",
+      "properties": {
+        "@id": "way/1364108940",
+        "amenity": "school",
+        "name": "Escola Municipal Murilo Garcia Moreira",
+        "operator": "Municipal",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.183497,
+          -19.9441453
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3396719146",
+      "properties": {
+        "@id": "node/3396719146",
+        "addr:city": "Itabira",
+        "addr:street": "Rua Domingos Lage",
+        "addr:suburb": "Ipoema",
+        "amenity": "school",
+        "name": "Escola Municipal Nonato Azevedo Campos"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.4343744,
+          -19.620275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3404190243",
+      "properties": {
+        "@id": "node/3404190243",
+        "amenity": "school",
+        "name": "Escola Municipal Odilia de Oliveira Costa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.3775631,
+          -19.5164997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11455602620",
+      "properties": {
+        "@id": "node/11455602620",
+        "addr:city": "João Monlevade",
+        "addr:housenumber": "4982",
+        "addr:postcode": "35.930-003",
+        "addr:street": "Avenida Getúlio Vargas",
+        "addr:suburb": "Carneirinhos",
+        "amenity": "school",
+        "name": "CESEC Professora Elza Maria",
+        "phone": "+553138523848",
+        "website": "https://srenovaera.educacao.mg.gov.br/55-escolas/150-cesec-professora-elza-maria",
+        "wikidata": "Q124012206"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1755506,
+          -19.8079251
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11457622309",
+      "properties": {
+        "@id": "node/11457622309",
+        "addr:city": "João Monlevade",
+        "amenity": "school",
+        "name": "Escola Infantil Pinguinho de Gente",
+        "ref:INEP": "31374431",
+        "wikidata": "Q124021314"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1821756,
+          -19.8396953
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11458119536",
+      "properties": {
+        "@id": "node/11458119536",
+        "addr:city": "João Monlevade",
+        "amenity": "school",
+        "name": "Escola Sesi Doutor Schlacher",
+        "ref:INEP": "31369675",
+        "wikidata": "Q124021546"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1677547,
+          -19.8176639
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12872114561",
+      "properties": {
+        "@id": "node/12872114561",
+        "addr:city": "Itabira",
+        "addr:postcode": "35900-538",
+        "addr:street": "Rua Juca Machado",
+        "addr:suburb": "Centro",
+        "amenity": "school",
+        "name": "COLÉGIO AUGE"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.2305161,
+          -19.6276302
+        ]
+      }
+    }
+  ]
+}

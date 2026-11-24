@@ -1,0 +1,8 @@
+Valores de operator:type no OSM: {nan: 46, 'public': 2}
+[escolas] lidas: 48 | descartadas (fora do recorte/duplicadas): 0 | sem nome: 6 | sem setor: 0 | finais: 48
+          dependencia: {'NAO_INFORMADA': 46, 'PUBLICA': 2}
+Arquivos de rios: ['osm_rios_bela_vista.geojson', 'osm_rios_itabira.geojson', 'osm_rios_joao_monlevade.geojson', 'osm_rios_rio_piracicaba.geojson', 'osm_rios_sao_goncalo.geojson']
+[rios] brutos: 379 | unicos (sem duplicados): 371 | descartados fora do recorte: 5 | finais: 366
+       sem nome: 229 | tipos: {'CORREGO': 350, 'RIO': 16}
+
+TOTAL de feicoes: setores 414 + escolas 48 + rios 366 = 828
