@@ -1,0 +1,9 @@
+# Arquivo original do IBGE (~175 MB): acima do limite de 100 MB do GitHub
+dados/brutos/MG_setores_CD2022.gpkg
+
+# Temporários do Python
+__pycache__/
+*.pyc
+
+# Senhas e variáveis locais
+.env
